@@ -9,16 +9,13 @@ TP packs for [Shibuya Library](https://github.com/shibuyakyo/shibuya-library-app
 | Official Kengi Pack | Kengi | RU, EN, CN | `kengi-1.zip` |
 | KarahumaPACK | Karahuma | RU, EN | `karahuma-1.zip` |
 | TP Pack for DLC Unicore | [Lensly](https://boosty.to/lenslyboost) | RU, EN | `unicore-lensly-1.zip` |
-| Regions | [pxtk.08](https://pxtk08.github.io/Electro-Cat-Web/#/files) | RU, EN | `regions-pxtk08-1.zip` |
 | Silver Pack | Zenlix | RU, EN | `silver-zenlix-1.zip` |
 | Primogems - about 37850 | неизвестен · unknown | RU, EN | `primogems-37850-1.zip` |
-| Reroll Account Farming | [pxtk.08](https://pxtk08.github.io/Electro-Cat-Web/#/files) | EN | `reroll-pxtk08-1.zip` |
 
 **Что изменилось · What changed**
 
 | Пак · Pack | Что изменилось | What changed |
 |---|---|---|
-| Regions — pxtk.08 | Файлы маршрутов прежние, маршруты объединены в один большой пак, два языка собраны вместе | Route files are the same, routes combined into one big pack, two languages together |
 | Silver Pack — Zenlix | Файлы маршрутов прежние, убраны два текстовых файла | Route files are the same, two text files removed |
 | Primogems - about 37850 | Добавлена английская версия: названия точек переведены | English version added: point names translated |
 
